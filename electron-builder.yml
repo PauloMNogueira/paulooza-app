@@ -1,0 +1,23 @@
+appId: dev.paulo.paulooza
+productName: Paulooza
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**
+  - package.json
+electronDist: node_modules/electron/dist
+mac:
+  target: dir
+  icon: build/icon.icns
+  category: public.app-category.developer-tools
+  identity: null
+  darkModeSupport: true
+# Sem asar: o motor roda como processo Node e o SDK chama o executável do Claude Code
+# que vem em node_modules; os dois precisam de arquivos de verdade no disco.
+asar: false
+# O node-pty (terminal) já vem compilado para o Mac (N-API, vale para qualquer Electron):
+# nada de recompilar dependências nativas no build.
+npmRebuild: false
+# Sem certificado: assina ad-hoc com o bundle id (ver build/after-sign.cjs).
+afterSign: build/after-sign.cjs

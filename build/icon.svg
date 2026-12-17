@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.22"/></filter>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A9A"/><stop offset="1" stop-color="#E8336F"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#g)" filter="url(#sh)"/>
+  <g transform="translate(180 194) scale(5.1)"><path d="M14.87,59.04C10.24,44.86 13.77,16.56 24.60,9.17C35.44,1.77 68.38,6.22 79.88,14.67C91.39,23.12 98.19,46.59 93.61,59.85C89.02,73.11 65.49,94.36 52.37,94.23C39.25,94.09 19.50,73.21 14.87,59.04Z" fill="#FFF5EC"/></g>
+  <g transform="translate(508 540) scale(2.8)" style="mix-blend-mode:normal"><path d="M54.59,13.69C69.26,16.32 92.03,33.27 94.31,46.19C96.60,59.11 80.54,86.28 68.27,91.21C56.01,96.15 31.05,85.90 20.73,75.77C10.40,65.64 0.66,40.78 6.30,30.43C11.95,20.09 39.92,11.06 54.59,13.69Z" fill="#FFD23F"/></g></svg>
